@@ -1,0 +1,7 @@
+.env
+supabase/.branches/
+supabase/.temp/
+node_modules/
+
+# Bruno environment files (contain secrets)
+bruno/environments/local.bru

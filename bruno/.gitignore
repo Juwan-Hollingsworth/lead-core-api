@@ -1,0 +1,3 @@
+# Bruno secrets - do not commit production secrets
+environments/production.bru
+!environments/*.example
